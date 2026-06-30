@@ -15,11 +15,10 @@ gracefully — if a tool isn't installed it just skips that part.
 ## Install
 
 ```text
-/plugin marketplace add ARjunVirk/claude-ringer
+/plugin marketplace add virkvarjun/claude-ringer
 /plugin install claude-ringer
 ```
 
-Replace `ARjunVirk/claude-ringer` with the `owner/repo` you publish this to.
 After install, restart Claude Code (or open `/hooks` once) so the hooks load.
 
 ## Requirements by platform
