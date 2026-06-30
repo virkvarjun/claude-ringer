@@ -1,0 +1,13 @@
+{
+  "name": "claude-ringer",
+  "owner": {
+    "name": "Arjun Virk"
+  },
+  "plugins": [
+    {
+      "name": "claude-ringer",
+      "source": "./plugins/claude-ringer",
+      "description": "Ring + desktop notification + spoken alert when Claude Code finishes responding or needs your input. Cross-platform (macOS / Linux / Windows)."
+    }
+  ]
+}

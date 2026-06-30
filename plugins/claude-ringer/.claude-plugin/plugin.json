@@ -1,0 +1,9 @@
+{
+  "name": "claude-ringer",
+  "version": "1.0.0",
+  "description": "Cross-platform ring, desktop notification, and spoken alert when Claude Code finishes responding or needs your input.",
+  "author": {
+    "name": "Arjun Virk"
+  },
+  "keywords": ["notifications", "hooks", "sound", "desktop", "ringer", "alert"]
+}
